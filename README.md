@@ -1,8 +1,16 @@
-# Sample N8N Workflow
-This is a simple workflow created with N8N:
+# Sample N8N Automation Workflow
 
-1. Fetch data from an API (JSON Placeholder)
-2. Process the data (filter fields)
-3. Send cleaned output to a Webhook
+This repository contains a simple workflow built with N8N.
 
-Tools: HTTP Node, Function Node, Webhook Node
+### ✔ Workflow Steps:
+1. Fetch JSON data from an API (JSON Placeholder)
+2. Process response using Function Node
+3. Send processed output to a Webhook
+
+### ✔ Tools:
+- N8N
+- HTTP Node
+- Function Node
+- Webhook Node
+
+This project demonstrates my ability to work with automation tools and build simple data pipelines.
